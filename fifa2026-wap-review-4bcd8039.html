@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>世界杯资料索引 | 信息整理站</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+            line-height: 1.6;
+            color: #222;
+            background: #f4f5f7;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        /* 深色头图 Hero */
+        .hero {
+            background: linear-gradient(145deg, #0a192f 0%, #112240 100%);
+            color: #e6f1ff;
+            padding: 80px 0 70px;
+            position: relative;
+            overflow: hidden;
+        }
+        .hero::after {
+            content: '';
+            position: absolute;
+            right: -30px;
+            top: -30px;
+            width: 280px;
+            height: 280px;
+            background: radial-gradient(circle, rgba(100,180,255,0.08) 0%, transparent 70%);
+            border-radius: 50%;
+            pointer-events: none;
+        }
+        .hero h1 {
+            font-size: 2.4rem;
+            font-weight: 600;
+            letter-spacing: -0.02em;
+            margin-bottom: 18px;
+        }
+        .hero .subhead {
+            font-size: 1.1rem;
+            color: #a8b2d1;
+            max-width: 680px;
+            margin-bottom: 28px;
+        }
+        .hero .tagline {
+            display: inline-block;
+            background: rgba(100, 200, 255, 0.12);
+            border-left: 3px solid #64c8ff;
+            padding: 8px 18px;
+            border-radius: 0 20px 20px 0;
+            font-size: 0.95rem;
+            color: #ccd6f6;
+        }
+        /* 主内容区 – 浅色背景 */
+        .main-content {
+            background: #fafbfc;
+            padding: 50px 0 30px;
+        }
+        .section-title {
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-bottom: 24px;
+            color: #0a192f;
+            border-bottom: 2px solid #dce1e9;
+            padding-bottom: 6px;
+            display: inline-block;
+        }
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 28px;
+            margin: 30px 0 40px;
+        }
+        .feature-card {
+            background: white;
+            border-radius: 18px;
+            padding: 28px 24px;
+            box-shadow: 0 4px 12px rgba(10, 25, 47, 0.04);
+            border: 1px solid #edf0f5;
+            transition: box-shadow 0.2s;
+        }
+        .feature-card:hover {
+            box-shadow: 0 8px 24px rgba(10, 25, 47, 0.08);
+        }
+        .feature-card h3 {
+            font-size: 1.15rem;
+            margin-bottom: 12px;
+            color: #0a192f;
+        }
+        .feature-card p {
+            font-size: 0.95rem;
+            color: #3a4a5e;
+        }
+        .feature-card .emoji-badge {
+            display: inline-block;
+            font-size: 1.8rem;
+            margin-bottom: 6px;
+        }
+        .desc-block {
+            background: white;
+            border-radius: 18px;
+            padding: 32px 30px;
+            margin: 36px 0;
+            border: 1px solid #e6eaef;
+        }
+        .desc-block p {
+            margin-bottom: 16px;
+            color: #2c3e50;
+        }
+        .desc-block a {
+            color: #0466c8;
+            text-decoration: none;
+            font-weight: 500;
+            border-bottom: 1px dotted #0466c8;
+        }
+        .desc-block a:hover {
+            border-bottom-style: solid;
+        }
+        .faq-mini {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 24px 36px;
+            margin: 30px 0 20px;
+        }
+        @media (max-width: 640px) {
+            .faq-mini {
+                grid-template-columns: 1fr;
+                gap: 18px;
+            }
+        }
+        .faq-item {
+            border-left: 3px solid #64c8ff;
+            padding-left: 16px;
+        }
+        .faq-item h4 {
+            font-size: 1rem;
+            font-weight: 600;
+            color: #0a192f;
+            margin-bottom: 6px;
+        }
+        .faq-item p {
+            font-size: 0.9rem;
+            color: #4a5b6f;
+        }
+        .footer-links {
+            background: #eef0f4;
+            padding: 30px 0;
+            text-align: center;
+            font-size: 0.9rem;
+            color: #4a5b6f;
+            border-top: 1px solid #dce1e9;
+        }
+        .footer-links a {
+            color: #0466c8;
+            text-decoration: none;
+            margin: 0 12px;
+            font-weight: 500;
+        }
+        .footer-links a:hover {
+            text-decoration: underline;
+        }
+        .footer-links .sep {
+            color: #b0b8c4;
+            margin: 0 4px;
+        }
+        .note {
+            font-size: 0.85rem;
+            color: #5e6f82;
+            background: #f0f3f8;
+            padding: 16px 22px;
+            border-radius: 14px;
+            margin: 28px 0 10px;
+        }
+        .inline-link-highlight {
+            background: #e2edfd;
+            padding: 0 6px;
+            border-radius: 6px;
+        }
+        @media (max-width: 600px) {
+            .hero h1 { font-size: 1.8rem; }
+            .hero { padding: 60px 0 50px; }
+            .feature-grid { gap: 18px; }
+        }
+    </style>
+</head>
+<body>
+
+<!-- Hero 区 -->
+<section class="hero">
+    <div class="container">
+        <h1>世界杯 · 资料整理手册</h1>
+        <p class="subhead">
+            从赛程、队伍到历史数据，我们把分散的信息重新归拢，做成一份更清晰的索引。不管你是老球迷还是刚入门，都能在这里找到线索。
+        </p>
+        <span class="tagline">基于公开信息的非官方整理站 · 持续更新</span>
+    </div>
+</section>
+
+<!-- 主内容区 -->
+<section class="main-content">
+    <div class="container">
+
+        <!-- 优势区：卡片式特点 -->
+        <h2 class="section-title">为什么用这个索引</h2>
+        <div class="feature-grid">
+            <div class="feature-card">
+                <div class="emoji-badge">📂</div>
+                <h3>信息分层清晰</h3>
+                <p>按预选赛、正赛、历史档案、热点队伍划分，不用反复跳转多个页面就能看到全貌。</p>
+            </div>
+            <div class="feature-card">
+                <div class="emoji-badge">🔎</div>
+                <h3>关键数据速查</h3>
+                <p>小组赛对阵、淘汰赛脉络、过往冠军列表，所有核心表格都做了目录化呈现。</p>
+            </div>
+            <div class="feature-card">
+                <div class="emoji-badge">📎</div>
+                <h3>原始出处标记</h3>
+                <p>每条资料都附带了来源参考或跳转链接，方便你对照官方或权威媒体报道。</p>
+            </div>
+        </div>
+
+        <!-- 说明区：从资料整理角度展开 -->
+        <div class="desc-block">
+            <p>
+                做这个索引页的初衷很简单：每次大赛前，想查点靠谱的资料总是散落在各处。所以我们花了一些时间，把与 <a href="https://fifa2026--wap.com">世界杯</a> 相关的赛程架构、参赛队变迁、举办国背景等内容，按照信息整理的习惯重新梳了一遍。这里没有预测，也没有倾向性评论，更像一个公共书架——把书脊朝外排好，你需要哪本自己抽。
+            </p>
+            <p>
+                目前涵盖的内容包括：各洲出线名额分配逻辑（2026 年扩军后的变化已标注）、近五届决赛阶段数据摘要、以及常用术语的通俗解释。每部分都尽量用最少的字把背景说清楚，再附上延伸阅读的入口。如果你只是想知道某个队伍的历史交战记录，或者想快速确认淘汰赛加时规则，翻这部分会比逐条搜索省力不少。
+            </p>
+            <p>
+                另外，考虑到手机阅读的场景，所有表格都做了响应式适配，段落也控制了长度。希望这个索引能成为你了解 <span class="inline-link-highlight">世界杯</span> 时顺手的一本小册子。
+            </p>
+        </div>
+
+        <!-- FAQ 摘要区 -->
+        <h2 class="section-title">常见问题 · 摘要</h2>
+        <div class="faq-mini">
+            <div class="faq-item">
+                <h4>为什么没有即时比分或直播链接？</h4>
+                <p>这个页面主要做静态资料索引，不涉及实时数据或流媒体。比分建议使用官方渠道或赛事数据 API。</p>
+            </div>
+            <div class="faq-item">
+                <h4>资料更新频率是多久？</h4>
+                <p>重大节点（抽签、名单公布、赛程调整）后 1–2 天内会同步更新。日常小修订视反馈而定。</p>
+            </div>
+            <div class="faq-item">
+                <h4>我可以复制或转载这里的内容吗？</h4>
+                <p>所有整理内容均基于公开信息，欢迎以非商业目的引用，但请保留原出处链接或注明来源。</p>
+            </div>
+            <div class="faq-item">
+                <h4>2026 年世界杯的赛制有哪些变化？</h4>
+                <p>正赛队伍扩至 48 支，小组赛阶段初步方案为 16 组每组 3 队，后续淘汰赛轮次相应调整。具体以官方最终公告为准。</p>
+            </div>
+        </div>
+
+        <!-- 附加提示 / 注意事项 -->
+        <div class="note">
+            💡 提示：索引中所涉及的赛事名称、标志及官方数据均归国际足联及相关组织所有。本页面仅作资料归集，不表示与 FIFA 有任何附属关系。如有错漏欢迎联系指正。
+        </div>
+
+    </div>
+</section>
+
+<!-- 底部链接区 -->
+<footer class="footer-links">
+    <div class="container">
+        <a href="https://fifa2026--wap.com">世界杯</a>
+        <span class="sep">·</span>
+        <a href="#">资料说明</a>
+        <span class="sep">·</span>
+        <a href="#">更新日志</a>
+        <span class="sep">·</span>
+        <a href="#">反馈</a>
+        <div style="margin-top: 12px; font-size: 0.8rem; color: #7b879a;">
+            © 索引页面 · 非官方 · 信息整理
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>
