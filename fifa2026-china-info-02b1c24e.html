@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>世界杯知识库 | FIFA2026 站点说明</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #f4f5f7;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            color: #1e2a3a;
+            line-height: 1.7;
+            padding: 2rem 1rem;
+        }
+
+        .container {
+            max-width: 720px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            border-radius: 24px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+            padding: 2.5rem 2rem 3rem;
+        }
+
+        h1 {
+            font-size: 2.2rem;
+            font-weight: 600;
+            letter-spacing: -0.02em;
+            margin-bottom: 0.25rem;
+            color: #0b1f33;
+            border-left: 5px solid #005a9c;
+            padding-left: 1.2rem;
+        }
+
+        .subhead {
+            font-size: 1rem;
+            color: #5e6f88;
+            margin-bottom: 2.5rem;
+            padding-left: 1.8rem;
+            border-bottom: 1px solid #e8ecf0;
+            padding-bottom: 1rem;
+        }
+
+        .section-title {
+            font-size: 1.25rem;
+            font-weight: 600;
+            margin: 2rem 0 0.8rem 0;
+            color: #1f3449;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .section-title::before {
+            content: "◆";
+            font-size: 0.75rem;
+            color: #005a9c;
+            opacity: 0.7;
+        }
+
+        p {
+            margin-bottom: 1.1rem;
+            font-size: 0.98rem;
+        }
+
+        a {
+            color: #005a9c;
+            text-decoration: none;
+            font-weight: 500;
+            border-bottom: 1px solid #d0d9e8;
+            transition: border-color 0.2s, background 0.15s;
+        }
+
+        a:hover {
+            border-bottom-color: #005a9c;
+            background: #f0f5fe;
+        }
+
+        .intro-card {
+            background: #f8f9fc;
+            padding: 1.2rem 1.4rem;
+            border-radius: 14px;
+            margin: 1.8rem 0 2rem 0;
+            border: 1px solid #e5eaf2;
+        }
+
+        .intro-card p {
+            margin-bottom: 0.5rem;
+            font-size: 0.96rem;
+        }
+
+        .intro-card strong {
+            color: #0b2b4a;
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+            margin: 1.2rem 0 1.6rem;
+        }
+
+        .feature-item {
+            background: #fafbfc;
+            border-radius: 12px;
+            padding: 0.9rem 1rem;
+            border: 1px solid #edf1f7;
+            font-size: 0.92rem;
+        }
+
+        .feature-item .label {
+            font-weight: 600;
+            color: #1f3449;
+            display: block;
+            margin-bottom: 0.2rem;
+        }
+
+        .feature-item .desc {
+            color: #4a5b72;
+        }
+
+        .notice-box {
+            background: #f2f6fd;
+            border-left: 4px solid #005a9c;
+            padding: 1rem 1.3rem;
+            border-radius: 0 12px 12px 0;
+            margin: 1.8rem 0 1rem;
+            font-size: 0.94rem;
+            color: #1f3347;
+        }
+
+        .notice-box strong {
+            color: #003f6b;
+        }
+
+        .faq-mini {
+            margin-top: 2.2rem;
+            padding-top: 1.2rem;
+            border-top: 1px solid #e2e7ef;
+        }
+
+        .faq-mini dt {
+            font-weight: 600;
+            margin: 1.2rem 0 0.2rem 0;
+            font-size: 0.96rem;
+            color: #1b2f45;
+        }
+
+        .faq-mini dd {
+            margin-left: 0;
+            font-size: 0.93rem;
+            color: #3d5169;
+            padding-bottom: 0.4rem;
+        }
+
+        .site-footer {
+            margin-top: 2.8rem;
+            padding-top: 1rem;
+            border-top: 1px solid #e8ecf2;
+            font-size: 0.85rem;
+            color: #768aa0;
+            text-align: center;
+        }
+
+        @media (max-width: 540px) {
+            body {
+                padding: 1rem 0.75rem;
+            }
+            .container {
+                padding: 1.5rem 1rem;
+                border-radius: 16px;
+            }
+            h1 {
+                font-size: 1.6rem;
+                padding-left: 0.8rem;
+            }
+            .subhead {
+                font-size: 0.9rem;
+                padding-left: 1rem;
+            }
+            .feature-grid {
+                grid-template-columns: 1fr;
+                gap: 0.7rem;
+            }
+            .intro-card {
+                padding: 1rem;
+            }
+            .notice-box {
+                padding: 0.8rem 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>世界杯信息站</h1>
+    <div class="subhead">FIFA2026 中国 · 站点说明与知识入口</div>
+
+    <!-- 介绍区：站点定位与可信说明 -->
+    <div class="intro-card">
+        <p><strong>关于这个站点</strong> —— 这里并非官方机构，而是一个围绕<a href="https://fifa2026-china.com">世界杯</a>赛事信息进行整理和引述的知识型页面。所有内容均基于公开资料汇编，旨在为中文用户提供一个清晰、可靠的信息索引起点。站点不收集用户数据，不嵌入广告，亦不提供博彩或投注引导。</p>
+        <p>页面从介绍、赛事结构、观赛提示等维度切入，帮助读者快速建立对2026年世界杯的整体认知。如需核对最权威的赛程与规则，建议直接访问国际足联官方渠道。</p>
+    </div>
+
+    <!-- 目录感布局：特点区块 -->
+    <div class="section-title">赛事基本信息</div>
+    <div class="feature-grid">
+        <div class="feature-item">
+            <span class="label">主办国</span>
+            <span class="desc">美国、加拿大、墨西哥</span>
+        </div>
+        <div class="feature-item">
+            <span class="label">参赛队伍</span>
+            <span class="desc">48 支（扩军后）</span>
+        </div>
+        <div class="feature-item">
+            <span class="label">比赛场次</span>
+            <span class="desc">104 场</span>
+        </div>
+        <div class="feature-item">
+            <span class="label">决赛日期</span>
+            <span class="desc">2026 年 7 月 19 日</span>
+        </div>
+    </div>
+
+    <!-- 说明区：站点内容定位 -->
+    <div class="section-title">本站内容说明</div>
+    <p>本页面属于轻量知识库入口，主要整理以下方向的信息：</p>
+    <p>• 赛程时间轴与举办城市概览（基于已公布的官方框架）；<br>
+    • 球队晋级路径与抽签规则解读（参考 FIFA 规程）；<br>
+    • 观赛相关提示：时区、转播平台、签证与旅行建议；<br>
+    • 历届世界杯数据对比与本届变化要点。</p>
+    <p>上述内容均标注来源或附有参考链接。因赛事筹备仍处于动态更新中，部分细节可能随官方调整而变化，请以最新公告为准。</p>
+
+    <!-- 提示区：可信与使用建议 -->
+    <div class="notice-box">
+        <strong>使用提示</strong> · 本站所有信息仅供学习与参考，不构成任何形式的承诺或保证。建议用户通过多种渠道交叉核对关键信息（如赛程、票务、入境政策）。<a href="https://fifa2026-china.com">世界杯</a>相关数据以国际足联及各国组委会官方发布为最终依据。
+    </div>
+
+    <!-- 相关信息区：FAQ 摘要 -->
+    <div class="faq-mini">
+        <div class="section-title">常见疑问摘要</div>
+        <dl>
+            <dt>2026 年世界杯为什么是 48 支球队？</dt>
+            <dd>这是国际足联自 2026 年起推行的扩军方案，小组赛阶段分为 16 个小组，每组 3 队，以增加更多参赛国家和地区的参与机会。</dd>
+
+            <dt>中国队有没有可能参加？</dt>
+            <dd>中国男足目前正在为亚洲区名额进行预选赛。若最终晋级，将是继 2002 年后第二次出现在世界杯正赛。具体结果需视预选赛进程而定。</dd>
+
+            <dt>在哪里可以购买官方门票？</dt>
+            <dd>官方票务将由 FIFA 统一管理，通常于赛前 1-2 年开放申请。请认准 FIFA 官网或授权合作伙伴，警惕非官方渠道的票务转让信息。</dd>
+        </dl>
+    </div>
+
+    <!-- 结尾与版权行 -->
+    <div class="site-footer">
+        本页面为独立信息汇编，与 FIFA 及任何主办国政府无直接关联。内容最后更新：2025 年 4 月。
+    </div>
+</div>
+
+</body>
+</html>
